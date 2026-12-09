@@ -1,0 +1,5 @@
+name: CrownOfTheRitual
+version: 1.0
+main: com.crown.smp.CrownPlugin
+api-version: '1.21'
+description: Crown of the Ritual SMP Plugin
